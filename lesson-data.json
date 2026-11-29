@@ -1,22 +1,17 @@
 {
   "lessons": [
     {
-      "id": "1",
-      "title": "Mengenal Huruf Ba",
-      "text": "ب",
-      "note": "Perhatikan bentuk huruf Ba.",
-      "question": "Huruf apakah ini?",
-      "options": ["ت", "ب", "ث"],
+      "id": "1795773617132",
+      "title": "mengenal huruf hijaiyah",
+      "text": "",
+      "note": "",
+      "question": "setelah huruf ب ",
+      "options": [
+        "ج",
+        "ح",
+        "ت"
+      ],
       "correct": 2
-    },
-    {
-      "id": "2",
-      "title": "Mengenal Huruf Jim",
-      "text": "ج",
-      "note": "Perhatikan huruf Jim.",
-      "question": "Huruf apakah ini?",
-      "options": ["ح", "خ", "ج"],
-      "correct": 3
     }
   ]
 }
