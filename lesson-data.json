@@ -1,1 +1,22 @@
-{"lessons":[]}
+{
+  "lessons": [
+    {
+      "id": "1",
+      "title": "Mengenal Huruf Ba",
+      "text": "ب",
+      "note": "Perhatikan bentuk huruf Ba.",
+      "question": "Huruf apakah ini?",
+      "options": ["ت", "ب", "ث"],
+      "correct": 2
+    },
+    {
+      "id": "2",
+      "title": "Mengenal Huruf Jim",
+      "text": "ج",
+      "note": "Perhatikan huruf Jim.",
+      "question": "Huruf apakah ini?",
+      "options": ["ح", "خ", "ج"],
+      "correct": 3
+    }
+  ]
+}
